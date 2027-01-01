@@ -95,7 +95,7 @@ jobs:
 
       - name: Crear versión en GitHub con los archivos
         if: startsWith(github.ref, 'refs/tags/v')
-        uses: softprops/action-gh-release@v2
+        uses: softprops/action-gh-release@v3
         with:
           name: Ansiedad Control ${{ env.VERSION_NAME }}
           files: |
